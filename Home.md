@@ -1,4 +1,7 @@
-Welcome to the cowbell wiki!
+#Cowbell
+****
+A place to share news, content, and event information with the Ansible community. 
+##What is Cowbell?
 
 This wiki will be super awesome. Incredi-bull, even. But it's currently under construction. If this was the 90's, I would put a cute little "under construction" icon here. Probably followed by dancing hamsters. But it's not the 90's, so instead I will just say: This thing is coming together. If you want more info about the broader intent for this wiki, go read [https://github.com/robynbergeron/cowbell/blob/master/README.md](the README.md in the repo), for now.
 
