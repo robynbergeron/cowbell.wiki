@@ -1,4 +1,5 @@
-#Cowbell Weekly Template - Week of Year/Month/Date - Year/Month/Date
+#Cowbell
+#Year/Month/Date - Year/Month/Date
 <!---
 Empty template to provide framework for Cowbell. 
 Template should be copied on a weekly basis to the top of This Week's Cowbell wiki.
@@ -9,6 +10,9 @@ Cowbell week runs Monday - Sunday, approximately; it doesn't need to be ridiculo
 -->
 ## Welcome to Cowbell! 
 Cowbell is a great place to share useful information for the worldwide Ansible community, including links to news, blog posts, information/updates about modules (including those seeking reviews for inclusion), events, and more. This information can in turn be promoted by other members of the Ansible community.
+
+Have an item to add to Cowbell? Read (a link that doesn't exist yet.)
+
 ### News Posts
 Stories or news from news organizations, industry analysts, and more.
 
