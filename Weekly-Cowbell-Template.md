@@ -48,7 +48,9 @@ Slideshare or Speakerdeck slides.
 
 ### Videos & Podcasts
 YouTube, Vimeo, Podcasts, Hangouts, etc.
+
 * Stuff here
+* Possible thing to think about: Github Pages. <http://robynbergeron.github.io/cowbell/>
 
 ## Code
 
@@ -109,4 +111,3 @@ CONTRIBUTOR NOTE:
 -->
 
 * [SCALE 14x (Southern California Linux Exposition)](https://www.socallinuxexpo.org/scale/14x). Event Dates: 2016/01/21 - 2016/01/24. [CFP ends 2015/10/30](https://www.socallinuxexpo.org/scale/14x/cfp).
-
