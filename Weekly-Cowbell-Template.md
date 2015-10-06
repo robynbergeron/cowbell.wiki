@@ -13,6 +13,7 @@ Cowbell is a great place to share useful information for the worldwide Ansible c
 
 Have an item to add to Cowbell? Read (a link that doesn't exist yet.)
 
+## Content
 ### News Posts
 Stories or news from news organizations, industry analysts, and more.
 
@@ -41,6 +42,16 @@ Please follow this format:
 * [Blog Post Title](http://put.a.real.link.here). 2015/10/07. Author name and/or [@twitter handle](http://twitter.com/robynbergeron).
 ** If you want to say a bit more or summarize, add a sub-bullet point like this one and fill in here!
 
+### Slides!
+Slideshare or Speakerdeck slides.
+* Stuff here
+
+### Videos & Podcasts
+YouTube, Vimeo, Podcasts, Hangouts, etc.
+* Stuff here
+
+## Code
+
 ### Module Love
 New modules seeking community reviews for inclusion, existing modules with feature or bugfix PRs that need additional testing, or modules needing new maintainers.
 
@@ -54,6 +65,9 @@ CONTRIBUTOR NOTE:
 -->
 
 * [New Module: Softlayer](https://github.com/ansible/ansible-modules-extras/pull/1020). Needs reviews for module guidelines and functionality.
+
+### New or Updated Repositories with Ansible Stuff  
+* Something here.
 
 ### Meetups
 Meetups in the next month with Ansible things happening! These can be [Ansible meetups](http://www.ansible.com/ansible-meetups), or not-Ansible-meetups where someone is talking about Ansible.
