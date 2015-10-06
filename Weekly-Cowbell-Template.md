@@ -71,6 +71,7 @@ CONTRIBUTOR NOTE:
 ### New or Updated Repositories with Ansible Stuff  
 * Something here.
 
+## Live and In Person!
 ### Meetups
 Meetups in the next month with Ansible things happening! These can be [Ansible meetups](http://www.ansible.com/ansible-meetups), or not-Ansible-meetups where someone is talking about Ansible.
 
